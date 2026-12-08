@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apk": "CinemaWall.apk",
-  "notes": "Intro now plays over the app, see-through\nRefresh All: each row spins then ticks, with an Updating library bar\nTap the account card to edit it (server, login, custom TV guide link)\nContinue Watching inside Movies and Series"
+  "notes": "New intro: a projector switches on and shows what's loading\nNew glass tab bar with icons, bigger logo\nOK now shows the player controls first (like TiviMate)\nResolution, FPS and audio badges in the player\nScreen resolution shown in About"
 }
