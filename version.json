@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apk": "CinemaWall.apk",
-  "notes": "New opening intro\nRefresh All syncs right in Settings with live status\nBanner no longer shows under the shortcut circles"
+  "notes": "Drag the seek bar with the mouse, time bubble on hover\nUp Next card with episode image and 5s countdown\nSkip Intro, episodes list and previous channel in the player\nSubtitle style, volume boost and jump size options"
 }
