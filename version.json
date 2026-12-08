@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk": "CinemaWall.apk",
-  "notes": "New intro: a projector switches on and shows what's loading\nNew glass tab bar with icons, bigger logo\nOK now shows the player controls first (like TiviMate)\nResolution, FPS and audio badges in the player\nScreen resolution shown in About"
+  "notes": "Home slideshow in full HD, posters shown sharp over a soft blur\nHome opens instantly from any tab\nNew intro with film countdown, replays when you come back\nLive TV: first press previews, second press full screen with no reload"
 }
