@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apk": "CinemaWall.apk",
-  "notes": "Full TV guide download + Content Sync settings\nPlayer control bar like TiviMate, pause on live\nPreview goes full screen without reloading\nManage Categories with flags\nSharper posters, faster filters, home polish\nMatches show only real sports channels"
+  "notes": "New opening intro\nRefresh All syncs right in Settings with live status\nBanner no longer shows under the shortcut circles"
 }
