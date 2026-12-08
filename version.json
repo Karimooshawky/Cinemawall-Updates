@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apk": "CinemaWall.apk",
-  "notes": "Cinema Wall name and new logo\nExoPlayer for beIN and every stream type\nIn-app updates"
+  "notes": "Full TV guide download + Content Sync settings\nPlayer control bar like TiviMate, pause on live\nPreview goes full screen without reloading\nManage Categories with flags\nSharper posters, faster filters, home polish\nMatches show only real sports channels"
 }
