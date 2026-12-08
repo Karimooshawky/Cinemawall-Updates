@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apk": "CinemaWall.apk",
-  "notes": "Drag the seek bar with the mouse, time bubble on hover\nUp Next card with episode image and 5s countdown\nSkip Intro, episodes list and previous channel in the player\nSubtitle style, volume boost and jump size options"
+  "notes": "Intro now plays over the app, see-through\nRefresh All: each row spins then ticks, with an Updating library bar\nTap the account card to edit it (server, login, custom TV guide link)\nContinue Watching inside Movies and Series"
 }
