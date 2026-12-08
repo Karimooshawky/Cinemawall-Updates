@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk": "CinemaWall.apk",
-  "notes": "Home slideshow in full HD, posters shown sharp over a soft blur\nHome opens instantly from any tab\nNew intro with film countdown, replays when you come back\nLive TV: first press previews, second press full screen with no reload"
+  "notes": "Slideshow control on Home: pause/play and dots that fill as each slide plays\nBrighter Home pictures, no more dark slides\nMovie and series pages: the picture behind the title slowly moves\nBigger app icon in the top bar"
 }
