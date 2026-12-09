@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apk": "CinemaWall.apk",
-  "notes": "TV Guide is now inside Live TV (Channels | TV Guide)\nHome slideshow: new Arabic and foreign movies and series, no wrestling or sports\nBrighter Home pictures\nBuffer choice right in the player menu, smoother start\nStream info shows the video codec (for 1080 channels)"
+  "notes": "Live TV: what's on now shows under each channel, with time and progress\nFixed text overlapping in Live TV categories\nLighter, faster Home\nHome slideshow prefers big wide pictures"
 }
