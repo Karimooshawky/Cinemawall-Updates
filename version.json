@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apk": "CinemaWall.apk",
-  "notes": "Slideshow control on Home: pause/play and dots that fill as each slide plays\nBrighter Home pictures, no more dark slides\nMovie and series pages: the picture behind the title slowly moves\nBigger app icon in the top bar"
+  "notes": "Live 1080 channels: picture fixed (no more sound only)\nFaster channel start and smoother streaming, new Buffer setting\nRemote menu key works everywhere in the app\nNew TV Guide screen (EPG)\nBrighter Home pictures for the projector\nNew 3D player look with pictures on the seek bar"
 }
