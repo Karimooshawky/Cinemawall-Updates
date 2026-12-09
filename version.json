@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apk": "CinemaWall.apk",
-  "notes": "Live 1080 channels: picture fixed (no more sound only)\nFaster channel start and smoother streaming, new Buffer setting\nRemote menu key works everywhere in the app\nNew TV Guide screen (EPG)\nBrighter Home pictures for the projector\nNew 3D player look with pictures on the seek bar"
+  "notes": "TV Guide is now inside Live TV (Channels | TV Guide)\nHome slideshow: new Arabic and foreign movies and series, no wrestling or sports\nBrighter Home pictures\nBuffer choice right in the player menu, smoother start\nStream info shows the video codec (for 1080 channels)"
 }
