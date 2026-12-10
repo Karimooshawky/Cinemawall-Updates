@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "apk": "CinemaWall.apk",
-  "notes": "Hold on a channel or category: Hide, Change logo (works with a finger too)\nSmarter channel logos for sports channels\nSeek bar: big picture card, end time, number keys jump\nHome slideshow: Arabic first, real Top 20 ranking, posters blend in\nNew cartoon intro: armchair, blanket, popcorn and a film strip\nLive matches marked LIVE in red\nProfile photo, weekly playlist refresh, new app icon"
+  "notes": "Settings in tiles, no long scrolling\nMy List: Favourites and Continue Watching tabs\nLogo library download fixed; pick any logo from gallery / USB\nSeek bar shows real scenes (prepared while you watch)\nIntro: real walking animation\nSlideshow: real Arabic / Egyptian titles\nClearer small text on the projector"
 }
