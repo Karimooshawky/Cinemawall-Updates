@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apk": "CinemaWall.apk",
-  "notes": "Settings in tiles, no long scrolling\nMy List: Favourites and Continue Watching tabs\nLogo library download fixed; pick any logo from gallery / USB\nSeek bar shows real scenes (prepared while you watch)\nIntro: real walking animation\nSlideshow: real Arabic / Egyptian titles\nClearer small text on the projector"
+  "notes": "Settings: sections on the left, options on the right\nBigger, sharper channel logos\nSlideshow: one copy of each film (no HD/FHD/2K repeats)\nIntro: a real room, white projector on a table\nSeek-bar scenes: another way to read them"
 }
