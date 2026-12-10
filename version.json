@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apk": "CinemaWall.apk",
-  "notes": "Settings: sections on the left, options on the right\nBigger, sharper channel logos\nSlideshow: one copy of each film (no HD/FHD/2K repeats)\nIntro: a real room, white projector on a table\nSeek-bar scenes: another way to read them"
+  "notes": "Intro: a 3D character who sits down in his armchair to watch\nIntro: the room is see-through again, a little\nBack to the app within 30 minutes: it carries on where you were\nUpdates install without the stuck Installing page and reopen the app"
 }
