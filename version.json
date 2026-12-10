@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apk": "CinemaWall.apk",
-  "notes": "Live TV: what's on now shows under each channel, with time and progress\nFixed text overlapping in Live TV categories\nLighter, faster Home\nHome slideshow prefers big wide pictures"
+  "notes": "New cartoon intro, plays every time you open the app\nRefresh All now updates the playlist and the EPG (TV guide); Done just closes\nLive TV channels no longer slide over the title\nSettings > Channel Logos + logo library: press ☰ on a channel > Change logo\nHome slideshow: Top 20 with rank badge and sharper posters"
 }
