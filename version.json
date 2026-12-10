@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apk": "CinemaWall.apk",
-  "notes": "New cartoon intro, plays every time you open the app\nRefresh All now updates the playlist and the EPG (TV guide); Done just closes\nLive TV channels no longer slide over the title\nSettings > Channel Logos + logo library: press ☰ on a channel > Change logo\nHome slideshow: Top 20 with rank badge and sharper posters"
+  "notes": "Hold on a channel or category: Hide, Change logo (works with a finger too)\nSmarter channel logos for sports channels\nSeek bar: big picture card, end time, number keys jump\nHome slideshow: Arabic first, real Top 20 ranking, posters blend in\nNew cartoon intro: armchair, blanket, popcorn and a film strip\nLive matches marked LIVE in red\nProfile photo, weekly playlist refresh, new app icon"
 }
