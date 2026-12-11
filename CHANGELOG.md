@@ -1,5 +1,13 @@
 # Changelog
 
+## Feshora 1.0.1 (new app: com.feshora.app)
+- Feshora is now its own app with its own updates (`feshora.json`, `Feshora.apk`). Install it once by hand, add your playlist again, then uninstall Cinema Wall.
+- Muse's animated Feshora header in the top bar, and the new 5 s intro.
+- Feshora badge in the corner of movies, with a Settings switch and how often it shows.
+- Home tiles at full quality, with their names on them.
+- Picture size is saved for each title, and the menu stays open until Back.
+- Sharp built-in logos for every beIN channel and the Egyptian channels, and SVG logos drawn sharp at any size.
+
 ## 3.1.1 (Feshora)
 - Intro: Muse's Feshora film (1920x1080, 4 s) ending on the FESHORA logo and "Every night is movie night"; the app no longer writes the name over it.
 - Top-bar logo in Muse's new rounded lettering.
