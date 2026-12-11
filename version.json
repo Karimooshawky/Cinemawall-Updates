@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "3.0.4",
+  "versionCode": 28,
+  "versionName": "3.1.1",
   "apk": "CinemaWall.apk",
-  "notes": "Updates install more reliably: if the quick install stalls, Android's installer opens instead\nClear message when an update can't install (also under Settings > Last error)\nSurprise Me from Home: Spin again spins Movies and Series together"
+  "notes": "Cinema Wall is now Feshora: new name, logo, popcorn-hat app icon, TV banner and intro film\nNew Home tiles: Surprise Me, Finder, Genres and Live Sports, with a white border on the one you're on\nSharper small text, and Settings > Text size\nSports page shows today's matches first, with channels grouped by network"
 }
