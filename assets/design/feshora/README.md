@@ -27,3 +27,12 @@ Still to update in code: app label/name strings, intro logo overlay text, packag
 - `feshora-feature-graphic-1024x500.png` — Play feature graphic.
 - `store-listing.md` — Play listing text EN + AR (short <=80 chars, full <=4000), tagline "Every night is movie night".
 - `intro/intro_feshora.mp4` — 4.0s intro, logo + "Entertainment without limits" reveal at end only.
+
+## Full list pack
+- `header-animation/feshora_header_frames.zip` — 900x216, 150 PNG frames 30fps transparent, head+reel, strip unrolls revealing FESHORA, 5s loop first=last.
+- `header-animation/feshora_header_closed.png` / `feshora_header_open.png` — 900x216 stills.
+- `header-animation/feshora_header_preview.mp4` — preview in top bar of home mockup at real size (300x72 on 1920x1080).
+- `feshora-header-static-900x216.png` — static fallback head+FESHORA transparent.
+- `screenshot-home-1920x1080.png`, `screenshot-surprise-me-1920x1080.png`, `screenshot-live-sports-1920x1080.png`, `screenshot-player-1920x1080.png` — Play screenshots.
+- `preview-header-animation.png`, `preview-header-static.png`, `preview-wordmark.png`, `preview-tv-banner.png`, `preview-play-icon.png`, `preview-feature-graphic.png` — each item on dark home mockup at real size.
+- Intro is 5.0s ending FESHORA + "Every night is movie night", 1920x1080 H.264 30fps no audio.
