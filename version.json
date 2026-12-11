@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "3.0.2",
+  "versionCode": 24,
+  "versionName": "3.0.3",
   "apk": "CinemaWall.apk",
-  "notes": "New intro: he switches the projector on, then Home grows out of the beam\nSurprise Me: movies and series together, browse left and right\nOne Finder, four bigger Home circles and clearer icons\nNew Sports page with club logos; Skip Intro no longer stays on screen\nFull screen on phones, sharper menu and channel logos"
+  "notes": "New top bar and bigger Home circles, made for 1080p screens\nSports: each match card shows the channels showing it\nSharper channel logos in Live TV\nRoulette sound in Surprise Me (you can turn it off in Settings)\nFaster Finder, smoother intro and Continue Watching fixes"
 }
