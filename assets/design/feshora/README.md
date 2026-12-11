@@ -36,3 +36,7 @@ Still to update in code: app label/name strings, intro logo overlay text, packag
 - `screenshot-home-1920x1080.png`, `screenshot-surprise-me-1920x1080.png`, `screenshot-live-sports-1920x1080.png`, `screenshot-player-1920x1080.png` — Play screenshots.
 - `preview-header-animation.png`, `preview-header-static.png`, `preview-wordmark.png`, `preview-tv-banner.png`, `preview-play-icon.png`, `preview-feature-graphic.png` — each item on dark home mockup at real size.
 - Intro is 5.0s ending FESHORA + "Every night is movie night", 1920x1080 H.264 30fps no audio.
+- `header-animation/` updated: 1080x252 canvas (84px tall, max 360 wide on 1920x1080), exact banner option 3 character head+shoulders, reel+strip FESHORA, 150 frames 30fps, stills, preview MP4 in top bar at real size.
+- `player-badge/feshora_player_badge_frames.zip` — 720x168 canvas (56px tall, max 240 wide), same animation with soft dark outline/shadow for 60% opacity over video, 150 frames 30fps.
+- `player-badge/feshora_player_badge_closed.png` / `feshora_player_badge_open.png` — stills.
+- `player-badge/feshora_player_badge_preview_bright.mp4` / `feshora_player_badge_preview_dark.mp4` — previews top-right at real size, 60% opacity, bright/dark scenes.
