@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.0.3",
+  "versionCode": 25,
+  "versionName": "3.0.4",
   "apk": "CinemaWall.apk",
-  "notes": "New top bar and bigger Home circles, made for 1080p screens\nSports: each match card shows the channels showing it\nSharper channel logos in Live TV\nRoulette sound in Surprise Me (you can turn it off in Settings)\nFaster Finder, smoother intro and Continue Watching fixes"
+  "notes": "Updates install more reliably: if the quick install stalls, Android's installer opens instead\nClear message when an update can't install (also under Settings > Last error)\nSurprise Me from Home: Spin again spins Movies and Series together"
 }
