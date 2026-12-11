@@ -15,3 +15,15 @@ Still to update in code: app label/name strings, intro logo overlay text, packag
 - `intro_feshora_first.png` / `intro_feshora_last.png` — first/last frames, 1920x1080.
 - `feshora_logo_reveal.png` — logo + tagline alone, transparent, 1200x400.
 - `feshora_logo_reveal.apng` — same reveal as a 1s transparent animation for in-code use.
+
+## Final rebrand pack (Cherry Bomb lettering, tagline "Entertainment without limits")
+- `feshora-wordmark-transparent-1600x400.png` — wordmark alone, transparent (loading/login/About).
+- `feshora-tv-banner-option1-1280x720.png`, `feshora-tv-banner-option1-320x180.png`, `feshora-tv-banner-option2-1280x720.png`, `feshora-tv-banner-option2-320x180.png` — TV banners, full background.
+- `feshora-header-wide-900x216.png` — wider header logo (popcorn-hat icon + FESHORA), transparent.
+- `feshora-header-logo-transparent-216px.png`, `feshora-header-logo-transparent-72px.png` — header logo, transparent.
+- `header-animation/feshora_header_frames.zip` — film-strip header animation, PNG sequence 150 frames, 30fps, 900x216, transparent, 5s loop (first=last frame, icon only). Strip opens 0-0.8s, holds to 3.8s, closes by 4.6s.
+- `header-animation/feshora_header_closed.png`, `header-animation/feshora_header_open.png` — stills.
+- `feshora-play-icon-512x512.png` — Play Store icon, no transparency.
+- `feshora-feature-graphic-1024x500.png` — Play feature graphic.
+- `store-listing.md` — Play listing text EN + AR (short <=80 chars, full <=4000), tagline "Every night is movie night".
+- `intro/intro_feshora.mp4` — 4.0s intro, logo + "Entertainment without limits" reveal at end only.
