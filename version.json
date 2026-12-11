@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.0.1",
+  "versionCode": 23,
+  "versionName": "3.0.2",
   "apk": "CinemaWall.apk",
-  "notes": "Intro fixed: the dark room is solid, the app shows only on the wall\nFilter panel is solid and opens below the icon bar\nGenres on Home: two big Movies and Series cards\nSlider no longer shows old series or titles with no year"
+  "notes": "New intro: he switches the projector on, then Home grows out of the beam\nSurprise Me: movies and series together, browse left and right\nOne Finder, four bigger Home circles and clearer icons\nNew Sports page with club logos; Skip Intro no longer stays on screen\nFull screen on phones, sharper menu and channel logos"
 }
