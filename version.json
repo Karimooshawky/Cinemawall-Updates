@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apk": "CinemaWall.apk",
-  "notes": "Intro: he turns the projector on, watches for a moment, and the camera moves into the picture. Any key skips it\nHome slider: this year's and last year's releases, Egyptian titles first, every title on the left\nScene pictures on the seek bar for catch-up too, and for every part you've watched\nLive TV: Up/Down shows the next channel and what's on, OK switches\nGenres on Home asks Movies or Series\nIf the app closes by itself, Settings > About > Last error shows why. Lighter on memory on 1 GB devices"
+  "notes": "New intro: a dark room, one picture on the wall\nSurprise Me: the posters spin and land on one film. Press again to spin again, OK skips the spin\nMood Finder: big glass cards and a live count of matching titles\nGlass filter with counts, and a small icon bar on Movies and Series\nHome: a big Continue Watching card and Top 20 in Your Library\nLighter on memory on 1 GB devices, and many small fixes"
 }
