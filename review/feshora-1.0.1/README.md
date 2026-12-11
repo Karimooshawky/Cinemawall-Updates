@@ -30,5 +30,4 @@ Feshora 1.0.1 is a new app: package `com.feshora.app`, version code 10001 (major
 
 ## Still needed from Muse
 1. Header and player badge: a white band about 7 px tall shows along the top and bottom inside the oval cutout (rows 10 to 18 and 237 to 241 of the 1080x252 header frames, and the same place on the badge). Please clear it so the oval is only the character and the background.
-2. Surprise Me tile: the character should hold the wand by its middle. In the final tile it is still held near its lower third.
-3. For Google Play later: a 512x512 icon, a 1024x500 feature graphic, a 1280x720 TV banner and the store listing text.
+2. For Google Play later: a 512x512 icon, a 1024x500 feature graphic, a 1280x720 TV banner and the store listing text.
