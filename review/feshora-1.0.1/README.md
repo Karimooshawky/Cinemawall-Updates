@@ -29,5 +29,5 @@ Feshora 1.0.1 is a new app: package `com.feshora.app`, version code 10001 (major
 - On beIN MAX, AFC and PREMIUM, the second line of the logo is dark purple, so it's faint on the dark tiles.
 
 ## Still needed from Muse
-1. Header and player badge: a white band about 7 px tall shows along the top and bottom inside the oval cutout (rows 10 to 18 and 237 to 241 of the 1080x252 header frames, and the same place on the badge). Please clear it so the oval is only the character and the background.
+1. Done (Dec 12): Muse cleared the white band along the top and bottom of the oval on the header and the player badge. It's in the rebuilt 1.0.1.
 2. For Google Play later: a 512x512 icon, a 1024x500 feature graphic, a 1280x720 TV banner and the store listing text.
