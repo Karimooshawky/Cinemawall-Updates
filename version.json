@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.0.1",
   "apk": "CinemaWall.apk",
-  "notes": "New intro: a dark room, one picture on the wall\nSurprise Me: the posters spin and land on one film. Press again to spin again, OK skips the spin\nMood Finder: big glass cards and a live count of matching titles\nGlass filter with counts, and a small icon bar on Movies and Series\nHome: a big Continue Watching card and Top 20 in Your Library\nLighter on memory on 1 GB devices, and many small fixes"
+  "notes": "Intro fixed: the dark room is solid, the app shows only on the wall\nFilter panel is solid and opens below the icon bar\nGenres on Home: two big Movies and Series cards\nSlider no longer shows old series or titles with no year"
 }
