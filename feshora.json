@@ -2,5 +2,5 @@
   "versionCode": 10001,
   "versionName": "1.0.1",
   "apk": "Feshora.apk",
-  "notes": "Feshora is now its own app with its own updates\nMuse's animated Feshora header and the new 5 s intro\nFeshora badge in the corner of movies, with a Settings switch\nPicture size is saved for each title\nSharp built-in logos for every beIN channel and the Egyptian channels\nHeader and movie badge without white edges on the oval"
+  "notes": "Feshora is now its own app with its own updates\nMuse's animated Feshora header and the new 5 s intro\nFeshora badge in the corner of movies, with a Settings switch\nPicture size is saved for each title\nSharp built-in logos for every beIN channel and the Egyptian channels\nHeader and movie badge without white edges on the oval\nSharper picture: asks the projector for its full picture size"
 }

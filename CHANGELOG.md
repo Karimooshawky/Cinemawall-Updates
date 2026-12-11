@@ -8,6 +8,7 @@
 - Picture size is saved for each title, and the menu stays open until Back.
 - Sharp built-in logos for every beIN channel and the Egyptian channels, and SVG logos drawn sharp at any size.
 - Rebuilt on Dec 12 (still 1.0.1): the header and the movie badge no longer show white edges on the oval. A device that already has 1.0.1 needs this file installed by hand.
+- Sharp picture (still 1.0.1): the app asks the projector for its biggest picture size, up to 1920x1080, instead of the small size Android picks (854x480 on Karim's projector). Settings > Display > Sharp picture turns it off. Settings > About > Screen also shows the projector's own picture size.
 
 ## 3.1.1 (Feshora)
 - Intro: Muse's Feshora film (1920x1080, 4 s) ending on the FESHORA logo and "Every night is movie night"; the app no longer writes the name over it.
