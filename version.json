@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apk": "CinemaWall.apk",
-  "notes": "Intro: a 3D character who sits down in his armchair to watch\nIntro: the room is see-through again, a little\nBack to the app within 30 minutes: it carries on where you were\nUpdates install without the stuck Installing page and reopen the app"
+  "notes": "Intro: he turns the projector on, watches for a moment, and the camera moves into the picture. Any key skips it\nHome slider: this year's and last year's releases, Egyptian titles first, every title on the left\nScene pictures on the seek bar for catch-up too, and for every part you've watched\nLive TV: Up/Down shows the next channel and what's on, OK switches\nGenres on Home asks Movies or Series\nIf the app closes by itself, Settings > About > Last error shows why. Lighter on memory on 1 GB devices"
 }
