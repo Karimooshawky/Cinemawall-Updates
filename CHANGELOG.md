@@ -9,6 +9,7 @@
 - Sharp built-in logos for every beIN channel and the Egyptian channels, and SVG logos drawn sharp at any size.
 - Rebuilt on Dec 12 (still 1.0.1): the header and the movie badge no longer show white edges on the oval. A device that already has 1.0.1 needs this file installed by hand.
 - Sharp picture (still 1.0.1): the app asks the projector for its biggest picture size, up to 1920x1080, instead of the small size Android picks (854x480 on Karim's projector). Settings > Display > Sharp picture turns it off. Settings > About > Screen also shows the projector's own picture size.
+- Android 14 build (still 1.0.1): built for Android 14 (minimum Android 5 unchanged), so Google Play Protect no longer blocks the install with "built for an older version of Android". Plain-http playlists and streams still work, the in-app updater uses a content link on Android 7 and newer, and the WhatsApp button in About opens WhatsApp on Android 11 and newer. Tested in emulators on Android 7.1 and 14.
 
 ## 3.1.1 (Feshora)
 - Intro: Muse's Feshora film (1920x1080, 4 s) ending on the FESHORA logo and "Every night is movie night"; the app no longer writes the name over it.
